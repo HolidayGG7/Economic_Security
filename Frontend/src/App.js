@@ -38,7 +38,7 @@ const ProtectedRoute = ({ children, adminOnly = false }) => {
 
 function AppContent() {
   return (
-    <Router>
+    <Router basename="/Economic_Security">
       <div className="App">
         <CustomCursor />
         <Navbar />
