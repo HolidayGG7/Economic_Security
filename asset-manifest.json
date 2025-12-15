@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Economic_Security/static/css/main.5de18ec0.css",
+    "main.js": "/Economic_Security/static/js/main.a5682b1c.js",
+    "index.html": "/Economic_Security/index.html",
+    "main.5de18ec0.css.map": "/Economic_Security/static/css/main.5de18ec0.css.map",
+    "main.a5682b1c.js.map": "/Economic_Security/static/js/main.a5682b1c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5de18ec0.css",
+    "static/js/main.a5682b1c.js"
+  ]
+}
